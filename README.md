@@ -200,6 +200,12 @@ Use `ALLOW_PRIVATE_NETWORK=true` only in trusted deployments. When enabled, prom
 | `bocha` | Yes | No | [博查 AI](https://open.bochaai.com/) |
 | `ydc` | Yes | No | [You.com Search](https://you.com/platform) |
 
+#### Using Monid (optional)
+
+Set `SEARCH_PROVIDER=tavily` and `MONID_API_KEY` in the MCP server environment to fetch Tavily search results through Monid.
+With this setup, `SEARCH_API_KEY` is optional.
+See the [Monid docs](https://docs.monid.ai) for setup details.
+
 ## Configuration for Other MCP Clients
 
 ### Claude Desktop

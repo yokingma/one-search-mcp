@@ -5,6 +5,10 @@
 - Preserve the shared search contract across providers: `safeSearch` values mean `0` off, `1` moderate, and `2` strict.
 - Map those documented levels explicitly to each provider's native values, and cover all three values in dispatch tests so provider enum ordering cannot invert the public API.
 
+## Optional Search Transports
+
+- Keep alternate transports in the provider adapter and reuse its result mapping and error handling. Apply the request deadline and cancellation across submission and polling.
+
 ## Honest Browser-Backed Tool Schemas
 
 - Browser-backed MCP tool schemas must only expose behavior that the current wrapper implementation actually honors.
