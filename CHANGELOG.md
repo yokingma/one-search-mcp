@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added optional Monid transport for Tavily searches via `MONID_API_KEY`.
+
 ## 2026-07-31
 
 - Fixed DuckDuckGo safe-search dispatch so the documented shared values now map correctly: `0` to off, `1` to moderate, and `2` to strict.
